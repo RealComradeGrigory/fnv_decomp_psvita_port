@@ -10,4 +10,6 @@ Fallout - Textures.bsa
 Fallout - Textures2.bsa
 FalloutNV.esm
 
+all of the files from fallout are inside of \common\Fallout New Vegas\Data btw
+
 Now launch the game and it should run
