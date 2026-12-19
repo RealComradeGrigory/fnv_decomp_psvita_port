@@ -13,3 +13,6 @@ FalloutNV.esm
 all of the files from fallout are inside of \common\Fallout New Vegas\Data btw
 
 Now launch the game and it should run
+
+PS
+I am not continuing this port anymore, becouse of the invidual called VitaGamer VG, i hope you choke on your own shit and explode
